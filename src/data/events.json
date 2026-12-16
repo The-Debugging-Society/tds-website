@@ -9,8 +9,9 @@
       "deadline": "20th December, 2026",
       "prizePool": "30K",
       "perks": "Participation Certificate & Goodies",
-      "registrationNote": "Scan the QR code on the poster to register",
-      "image": "/events/CodeSolstice.png"
+      "registrationNote": "Or scan the QR code on the poster",
+      "image": "/events/CodeSolstice.png",
+      "link": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
     }
   ],
   "past": [
