@@ -1,5 +1,18 @@
 {
-  "upcoming": [],
+  "upcoming": [
+    {
+      "title": "CodeSolstice",
+      "subtitle": "The Ultimate Virtual Hackathon",
+      "tags": ["Upcoming", "Virtual hackathon", "30K prize pool"],
+      "tagline": "When the Night Is Longest, Build Something That Lasts.",
+      "description": "The Debugging Society's winter virtual hackathon. Team up, build through the longest night, and ship something that lasts.",
+      "deadline": "20th December, 2026",
+      "prizePool": "30K",
+      "perks": "Participation Certificate & Goodies",
+      "registrationNote": "Scan the QR code on the poster to register",
+      "image": "/events/CodeSolstice.png"
+    }
+  ],
   "past": [
     {
       "title": "Matiks League 2026",
