@@ -21,15 +21,18 @@ const router = createBrowserRouter(
                     <Route path="past" element={<PastEvents />} />
                     <Route path="past-workshop" element={<PastWorkshops />} />
                 </Route>
-                <Route path="/codesolstice/round-2" element={<CodeSolsticeResults />} />
-                <Route path="/codesolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/codesolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/coldsolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/coldsolstice/round-2" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/coldsolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/events/codesolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/events/codesolstice/round-2" element={<Navigate to="/codesolstice/round-2" replace />} />
-                <Route path="/events/codesolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/codesolstice/round-1" element={<CodeSolsticeResults />} />
+                <Route path="/codesolstice" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/codesolstice/results" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/codesolstice/round-2" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/coldsolstice" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/coldsolstice/round-1" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/coldsolstice/round-2" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/coldsolstice/results" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/events/codesolstice" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/events/codesolstice/round-1" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/events/codesolstice/round-2" element={<Navigate to="/codesolstice/round-1" replace />} />
+                <Route path="/events/codesolstice/results" element={<Navigate to="/codesolstice/round-1" replace />} />
                 <Route path="/resources" element={<Resources />} />
             </Route>
             <Route path="*" element={<NotFound />} />

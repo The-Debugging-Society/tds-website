@@ -144,7 +144,7 @@ function FeaturedUpcomingEvent({ event }) {
           <div className="mt-[2.2vw] flex flex-wrap items-center gap-[1.8vw] max-[1025px]:mt-[5vw] max-[1025px]:gap-[4vw]">
             {isOngoing && event.resultsPath ? (
               <>
-                <PillButton to={event.resultsPath}>Round 2 results</PillButton>
+                <PillButton to={event.resultsPath}>Round 1 results</PillButton>
                 {event.link && (
                   <a
                     href={event.link}
@@ -167,7 +167,7 @@ function FeaturedUpcomingEvent({ event }) {
                     to={event.resultsPath}
                     className="link-underline inline-flex items-center gap-1.5 text-[1.05vw] font-medium text-white max-[1025px]:text-[2.4vw] max-md:text-[3.8vw]"
                   >
-                    Round 2 results
+                    Round 1 results
                     <IconArrowRight aria-hidden="true" size={16} stroke={1.8} />
                   </Link>
                 )}
