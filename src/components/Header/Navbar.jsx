@@ -6,7 +6,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 import { useLenis } from "lenis/react";
 import PillButton from "../ui/pill-button";
-import { NAV_HEIGHT, WHATSAPP_URL } from "../../lib/constants";
+import { INSTAGRAM_URL, NAV_HEIGHT } from "../../lib/constants";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -104,7 +104,7 @@ const Navbar = () => {
 
         <div className="flex items-center gap-4">
           <div className="max-lg:hidden">
-            <PillButton href={WHATSAPP_URL}>Join the community</PillButton>
+            <PillButton href={INSTAGRAM_URL}>Follow us</PillButton>
           </div>
           <button
             type="button"
@@ -160,7 +160,7 @@ const Navbar = () => {
           className="transition-opacity duration-500 motion-reduce:transition-none"
           style={{ opacity: menuOpen ? 1 : 0, transitionDelay: menuOpen ? "0.6s" : "0s" }}
         >
-          <PillButton href={WHATSAPP_URL}>Join the community</PillButton>
+          <PillButton href={INSTAGRAM_URL}>Follow us</PillButton>
         </div>
       </div>
     </>

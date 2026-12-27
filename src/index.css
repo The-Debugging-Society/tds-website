@@ -364,3 +364,198 @@ body {
     animation: none;
   }
 }
+
+/* Visually hidden utility (accessible to screen readers, revealed on focus for skip links) */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Results table: container-queried responsive table with sticky headers */
+.tds-table-wrapper {
+  overflow-x: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.tds-results-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.tds-results-table thead th {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 2;
+  background-color: #090e20;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.tds-results-table th:has(> button) {
+  padding: 0;
+}
+
+.tds-results-table th > button {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  inline-size: 100%;
+  min-block-size: 44px;
+  padding: 0.875rem 1.25rem;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.tds-results-table th > button:focus-visible {
+  outline: 2px solid #3b82f6;
+  outline-offset: -2px;
+}
+
+.tds-results-table th .sort-icon {
+  transition: transform 0.2s ease, opacity 0.2s ease, color 0.2s ease;
+  opacity: 0.4;
+}
+
+.tds-results-table th[aria-sort] .sort-icon {
+  opacity: 1;
+  color: #60a5fa;
+}
+
+.tds-results-table th[aria-sort="descending"] .sort-icon {
+  transform: rotate(180deg);
+}
+
+.tds-results-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.tds-results-table tbody tr:hover {
+  background-color: rgba(59, 130, 246, 0.06);
+}
+
+.tds-results-table tbody th,
+.tds-results-table tbody td {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  vertical-align: top;
+}
+
+.tds-results-table tbody tr:last-child th,
+.tds-results-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+@container (width < 680px) {
+  .tds-table-wrapper {
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+  }
+
+  .tds-results-table,
+  .tds-results-table thead,
+  .tds-results-table tbody,
+  .tds-results-table tr,
+  .tds-results-table th,
+  .tds-results-table td {
+    display: block;
+  }
+
+  .tds-results-table thead {
+    display: none;
+  }
+
+  .tds-results-table tbody {
+    display: flex;
+    flex-direction: column;
+    gap: 0.875rem;
+  }
+
+  .tds-results-table tbody tr {
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 1rem;
+    background-color: #080c1a;
+    background-image: linear-gradient(180deg, #0b1124 0%, #060914 100%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+  }
+
+  .tds-results-table tbody th[scope="row"] {
+    background-color: #0d152e;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 1rem 1.125rem;
+  }
+
+  .tds-results-table tbody td {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1.125rem;
+    text-align: right;
+  }
+
+  .tds-results-table tbody td[data-label]::before {
+    content: attr(data-label) ": ";
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+    text-align: left;
+    flex-shrink: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tds-results-table th .sort-icon,
+  .tds-results-table tbody tr {
+    transition: none;
+  }
+}
+
+/* ------------------------------------------------------------------
+   CodeSolstice Results Card Sheen (native to TDS #03050c / #3b82f6)
+   Subtle pointer-reactive blue radial highlight inside shortlist cards.
+   ------------------------------------------------------------------ */
+.solstice-team-card {
+  --spot-x: 50%;
+  --spot-y: 50%;
+  position: relative;
+}
+
+.solstice-team-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    260px circle at var(--spot-x) var(--spot-y),
+    rgba(96, 165, 250, 0.16),
+    rgba(59, 130, 246, 0.04) 45%,
+    transparent 75%
+  );
+}
+
+.solstice-team-card:hover::before,
+.solstice-team-card:focus-within::before {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .solstice-team-card::before {
+    transition: none;
+  }
+}

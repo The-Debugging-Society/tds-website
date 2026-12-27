@@ -1,7 +1,8 @@
 import { useRef } from "react";
+import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { IconCalendarEvent, IconGift, IconQrcode, IconTrophy } from "@tabler/icons-react";
+import { IconArrowRight, IconCalendarEvent, IconGift, IconQrcode, IconTrophy } from "@tabler/icons-react";
 import EventGrid from "./EventGrid";
 import PillButton from "../ui/pill-button";
 import eventsData from "../../data/events.json";
@@ -127,6 +128,15 @@ function FeaturedUpcomingEvent({ event }) {
             <PillButton href={event.link || WHATSAPP_URL}>
               {event.link ? "Register now" : "Join for updates"}
             </PillButton>
+            {event.resultsPath && (
+              <Link
+                to={event.resultsPath}
+                className="link-underline inline-flex items-center gap-1.5 text-[1.05vw] font-medium text-white max-[1025px]:text-[2.4vw] max-md:text-[3.8vw]"
+              >
+                Round 2 results
+                <IconArrowRight aria-hidden="true" size={16} stroke={1.8} />
+              </Link>
+            )}
             {event.registrationNote && (
               <p className="inline-flex items-center gap-[0.6vw] font-mono text-[0.9vw] text-white/65 max-[1025px]:gap-2 max-[1025px]:text-[2.2vw] max-md:text-[3.4vw]">
                 <IconQrcode aria-hidden="true" className="size-[1.3em] shrink-0 text-[#3b82f6]" stroke={1.6} />

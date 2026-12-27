@@ -7,6 +7,7 @@ import Blogs from "./Blogs";
 import Eventspage from "./Events";
 import Layout from "./Layout";
 import Resources from "./Resources";
+import CodeSolsticeResults from "./CodeSolsticeResults";
 
 export {
   Home,
@@ -18,4 +19,5 @@ export {
   NotFound,
   Blogs,
   Resources,
+  CodeSolsticeResults,
 };

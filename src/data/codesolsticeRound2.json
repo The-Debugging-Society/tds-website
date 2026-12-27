@@ -1,0 +1,202 @@
+{
+  "eventTitle": "CodeSolstice",
+  "subtitle": "The Ultimate Virtual Hackathon",
+  "tagline": "When the Night Is Longest, Build Something That Lasts.",
+  "roundLabel": "Round 2 Results",
+  "roundShort": "Round 2",
+  "announcementDate": "December 2026",
+  "roundTagline": "46 out of 1000 teams shortlisted from Round 2 of The Debugging Society's winter virtual hackathon.",
+  "totalTeams": 1000,
+  "image": "/events/CodeSolstice.png",
+  "unstopUrl": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+  "prizePool": "30K",
+  "perks": "Participation Certificate & Goodies",
+  "nextStep": "Further instructions and next-round details will be shared directly with qualified team leaders via email and WhatsApp.",
+  "showPodium": false,
+  "teams": [
+    {
+      "teamName": "Aloo bhukara",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Alpha",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "alt+f4",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Axioms",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "ByteCoders",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "ChillVibes",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Chronora",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Claude’s Clan",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Code coven",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "CodeHack",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "CODEHUNTERS",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "CoreX",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "DS Nexus",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "DynamicDuo",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "E-DOOT",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "F1-RS",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Four Minds",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Galaxy",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Hackers of Sparta",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "HACKVERSE",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "House Atreides",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Kernal Panic",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "LOCAL HOSTS",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Low_Cortisol",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Merge-Conflicts",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Narnia",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Nsut x Thapar",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "OOPS",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "paranoidPPL",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Phantom",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Rising Stars",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Skydive",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "sutt",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Syntax Sages",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Team Apex!",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Team DOOM",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Team INNOVNEXA",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Team Trendsetters",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Team Webforge",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "TechTeam",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "THE GLITCH GANG",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "The Lone Wolves",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "TwoBrainCells",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "WEAREDEVS",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "Whispers",
+      "status": "Qualified"
+    },
+    {
+      "teamName": "y qwen fe",
+      "status": "Qualified"
+    }
+  ]
+}
