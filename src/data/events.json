@@ -3,16 +3,42 @@
     {
       "title": "CodeSolstice",
       "subtitle": "The Ultimate Virtual Hackathon",
-      "tags": ["Upcoming", "Virtual hackathon", "30K prize pool"],
+      "status": "ongoing",
+      "tags": ["Ongoing", "Virtual hackathon", "30K prize pool"],
       "tagline": "When the Night Is Longest, Build Something That Lasts.",
       "description": "The Debugging Society's winter virtual hackathon. Team up, build through the longest night, and ship something that lasts.",
       "deadline": "20th December, 2026",
       "prizePool": "30K",
       "perks": "Participation Certificate & Goodies",
-      "registrationNote": "Or scan the QR code on the poster",
       "image": "/events/CodeSolstice.png",
       "link": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
       "resultsPath": "/codesolstice/round-2"
+    },
+    {
+      "title": "Click2Cart",
+      "subtitle": "Multi-Objective Session Recommendation",
+      "status": "ongoing",
+      "tags": ["Ongoing", "Kaggle", "ML challenge"],
+      "tagline": "Predict User Intent — Clicks → Carts → Orders",
+      "description": "A multi-objective session recommendation challenge on Kaggle. Predict user intent across clicks, carts, and orders to win exciting prizes.",
+      "schedule": "21st – 27th December, 2026",
+      "platform": "Kaggle",
+      "prizePool": "Exciting Prizes",
+      "registrationNote": "Scan the QR code on the poster to register",
+      "image": "/events/Click2Cart.jpg"
+    },
+    {
+      "title": "DSA Battlegrounds",
+      "subtitle": "Competitive DSA Tournament",
+      "status": "ongoing",
+      "tags": ["Ongoing", "HackerRank", "DSA"],
+      "description": "A competitive DSA tournament on HackerRank. Battle through open contests to break into the Top 16 and claim the winner's spot.",
+      "schedule": "19th – 31st December, 2026",
+      "platform": "HackerRank",
+      "format": "Open Contests → Top 16 → Winner",
+      "prizePool": "Exciting Prizes",
+      "registrationNote": "Scan the QR code on the poster to register",
+      "image": "/events/DSA%20Batterground.jpg"
     }
   ],
   "past": [
