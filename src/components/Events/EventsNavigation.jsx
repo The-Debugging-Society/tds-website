@@ -3,9 +3,11 @@ import { MotionConfig, motion } from "motion/react";
 import eventsData from "../../data/events.json";
 
 const hasUpcoming = eventsData.upcoming.length > 0;
+const hasOngoing = eventsData.upcoming.some((event) => event.status === "ongoing");
+const primaryTabLabel = hasOngoing ? "Ongoing" : "Upcoming";
 
 const tabs = [
-  { label: "Upcoming", to: "/events/upcoming", dot: hasUpcoming, match: (path) => path === "/events" || path === "/events/upcoming" },
+  { label: primaryTabLabel, to: "/events/upcoming", dot: hasUpcoming, match: (path) => path === "/events" || path === "/events/upcoming" },
   { label: "Past events", to: "/events/past", match: (path) => path === "/events/past" },
   { label: "Workshops", to: "/events/past-workshop", match: (path) => path === "/events/past-workshop" },
 ];
