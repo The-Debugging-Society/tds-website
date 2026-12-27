@@ -11,7 +11,8 @@
       "perks": "Participation Certificate & Goodies",
       "registrationNote": "Or scan the QR code on the poster",
       "image": "/events/CodeSolstice.png",
-      "link": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438"
+      "link": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+      "resultsPath": "/codesolstice/round-2"
     }
   ],
   "past": [

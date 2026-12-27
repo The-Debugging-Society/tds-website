@@ -1,7 +1,7 @@
 import { createRoot } from 'react-dom/client';
 import './index.css';
-import { createBrowserRouter, createRoutesFromElements, Route, RouterProvider } from 'react-router-dom';
-import { Home, About, Community, Layout, Alumni, NotFound, Blogs, Eventspage, Resources } from './pages/index.js';
+import { createBrowserRouter, createRoutesFromElements, Navigate, Route, RouterProvider } from 'react-router-dom';
+import { Home, About, Community, Layout, Alumni, NotFound, Blogs, Eventspage, Resources, CodeSolsticeResults } from './pages/index.js';
 import { UpcomingEvents, PastEvents, PastWorkshops } from './components/Events/index.js';
 
 const router = createBrowserRouter(
@@ -20,6 +20,15 @@ const router = createBrowserRouter(
                     <Route path="past" element={<PastEvents />} />
                     <Route path="past-workshop" element={<PastWorkshops />} />
                 </Route>
+                <Route path="/codesolstice/round-2" element={<CodeSolsticeResults />} />
+                <Route path="/codesolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/codesolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/coldsolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/coldsolstice/round-2" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/coldsolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/events/codesolstice" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/events/codesolstice/round-2" element={<Navigate to="/codesolstice/round-2" replace />} />
+                <Route path="/events/codesolstice/results" element={<Navigate to="/codesolstice/round-2" replace />} />
                 <Route path="/resources" element={<Resources />} />
             </Route>
             <Route path="*" element={<NotFound />} />
