@@ -240,7 +240,7 @@ export default function CodeSolsticeResultsTable({
   teams = [],
   totalTeams,
   showPodium = false,
-  roundLabel = "Round 2",
+  roundLabel = "Round 1",
 }) {
   const searchId = useId();
   const inputRef = useRef(null);
@@ -353,7 +353,7 @@ export default function CodeSolsticeResultsTable({
             The shortlist will appear here
           </h3>
           <p className="mt-4 text-[clamp(1rem,1.15vw,1.125rem)] leading-[1.6] text-white/75">
-            We are finalizing the CodeSolstice Round 2 evaluations. Once published, you will be able to search and
+            We are finalizing the CodeSolstice Round 1 evaluations. Once published, you will be able to search and
             verify qualified teams right here.
           </p>
           <div className="mt-8">
@@ -476,7 +476,7 @@ export default function CodeSolsticeResultsTable({
             >
               <table className="tds-results-table w-full text-left">
                 <caption id="codesolstice-results-caption" className="visually-hidden">
-                  CodeSolstice Round 2 shortlisted teams
+                  CodeSolstice Round 1 shortlisted teams
                 </caption>
                 <thead>
                   <tr>

@@ -17,7 +17,7 @@ import StringLine from "../components/ui/string-line";
 import PillButton from "../components/ui/pill-button";
 import { InteractiveSnowfall } from "../components/Events/InteractiveSnow";
 import CodeSolsticeResultsTable from "../components/Events/CodeSolsticeResultsTable";
-import resultsData from "../data/codesolsticeRound2.json";
+import resultsData from "../data/codesolsticeRound1.json";
 import { INSTAGRAM_URL } from "../lib/constants";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
@@ -70,7 +70,7 @@ export default function CodeSolsticeResults() {
   );
 
   const overviewStats = [
-    { icon: IconCalendarEvent, label: "Stage", value: resultsData.roundShort || "Round 2" },
+    { icon: IconCalendarEvent, label: "Stage", value: resultsData.roundShort || "Round 1" },
     { icon: IconUsers, label: "Total Teams", value: totalTeams ? totalTeams.toLocaleString("en-IN") : `${teams.length}` },
     { icon: IconTrophy, label: "Prize Pool", value: resultsData.prizePool || "30K" },
     { icon: IconGift, label: "Perks", value: resultsData.perks || "Certificates & Goodies" },
@@ -99,7 +99,7 @@ export default function CodeSolsticeResults() {
 
         <div className="grid grid-cols-12 items-end gap-[4vw] max-[1025px]:grid-cols-1 max-[1025px]:gap-10">
           <div className="col-span-7 max-[1025px]:col-span-1">
-            <SectionLabel path="codesolstice/round-2" animateOnScroll={false} className="mb-4" />
+            <SectionLabel path="codesolstice/round-1" animateOnScroll={false} className="mb-4" />
 
             <TextReveal stagger={0.015} animateOnScroll={false}>
               <h1 className="text-[clamp(3.1rem,7.8vw,7.4rem)] font-semibold leading-[0.92] tracking-[-0.03em] text-white">
@@ -123,8 +123,8 @@ export default function CodeSolsticeResults() {
                 <p className="text-[clamp(1rem,1.2vw,1.1875rem)] leading-[1.6] text-white/75">
                   {hasResults
                     ? resultsData.roundTagline ||
-                      "Teams advancing from Round 2 of The Debugging Society's winter virtual hackathon."
-                    : "Official Round 2 shortlist for The Debugging Society's winter virtual hackathon."}
+                      "Teams advancing from Round 1 of The Debugging Society's winter virtual hackathon."
+                    : "Official Round 1 shortlist for The Debugging Society's winter virtual hackathon."}
                 </p>
               </TextReveal>
             </div>
@@ -186,21 +186,21 @@ export default function CodeSolsticeResults() {
 
       {/* Results List */}
       <section
-        aria-labelledby="round-2-shortlist-heading"
+        aria-labelledby="round-1-shortlist-heading"
         className="relative z-20 px-[4vw] py-[5vw] max-[1025px]:px-[5vw] max-[1025px]:py-[10vw]"
       >
         <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
           <div>
             <SectionLabel path="shortlist" className="mb-3" />
             <h2
-              id="round-2-shortlist-heading"
+              id="round-1-shortlist-heading"
               className="text-[clamp(2.25rem,4.6vw,4.25rem)] font-semibold leading-[1] tracking-tight text-white"
             >
               Qualified Teams
             </h2>
           </div>
           <p className="max-w-[38ch] text-sm leading-relaxed text-white/60 sm:text-right">
-            Congratulations to every team advancing from Round 2. Press{" "}
+            Congratulations to every team advancing from Round 1. Press{" "}
             <kbd className="rounded border border-white/20 bg-white/[0.06] px-1.5 py-0.5 font-mono text-[11px] text-white/85">
               /
             </kbd>{" "}
@@ -212,7 +212,7 @@ export default function CodeSolsticeResults() {
           teams={teams}
           totalTeams={totalTeams}
           showPodium={Boolean(resultsData.showPodium)}
-          roundLabel={resultsData.roundShort || "Round 2"}
+          roundLabel={resultsData.roundShort || "Round 1"}
         />
       </section>
 
