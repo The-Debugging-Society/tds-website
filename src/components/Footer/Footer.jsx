@@ -6,7 +6,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { useGSAP } from '@gsap/react'
 import PillButton from '../ui/pill-button'
 import FluidGlow from '../ui/fluid-glow'
-import { WHATSAPP_URL } from '../../lib/constants'
+import { INSTAGRAM_URL, WHATSAPP_URL } from '../../lib/constants'
 
 gsap.registerPlugin(useGSAP, ScrollTrigger)
 
@@ -18,7 +18,7 @@ const links = [
 ]
 
 const socials = [
-  { icon: IconBrandInstagram, href: 'https://www.instagram.com/thedebuggingsocietynsut/', label: 'Instagram' },
+  { icon: IconBrandInstagram, href: INSTAGRAM_URL, label: 'Instagram' },
   { icon: IconBrandLinkedin, href: 'https://www.linkedin.com/company/thedebuggingsocietynsut/', label: 'LinkedIn' },
   { icon: IconBrandWhatsapp, href: WHATSAPP_URL, label: 'WhatsApp' },
 ]
@@ -48,7 +48,7 @@ const Footer = () => {
   return (
     <footer
       ref={footerRef}
-      className="relative isolate w-full overflow-hidden bg-[#03050c] px-[4vw] pt-[10vw] text-white max-[1025px]:px-[5vw] max-md:pt-[20vw]"
+      className="relative isolate w-full overflow-hidden bg-[#03050c] px-[4vw] pt-[5vw] text-white max-[1025px]:px-[5vw] max-md:pt-[10vw]"
     >
       {/* Flowing blue light rising from the bottom of the page, behind the glass card */}
       <FluidGlow className="absolute inset-0 -z-10" />
@@ -70,8 +70,8 @@ const Footer = () => {
             <p className="w-[80%] text-end text-[3.6vw] font-medium leading-[1.1] tracking-tight max-[1025px]:w-full max-[1025px]:text-center max-[1025px]:text-[6vw] max-md:text-[8vw]">
               Ready to code with us?
             </p>
-            <PillButton href={WHATSAPP_URL}>
-              Join the community
+            <PillButton href={INSTAGRAM_URL}>
+              Follow us
             </PillButton>
           </div>
         </div>

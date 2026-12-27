@@ -2,11 +2,19 @@ import { useRef } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
-import { IconArrowRight, IconCalendarEvent, IconGift, IconQrcode, IconTrophy } from "@tabler/icons-react";
-import EventGrid from "./EventGrid";
+import {
+  IconArrowRight,
+  IconArrowUpRight,
+  IconCalendarEvent,
+  IconCode,
+  IconGift,
+  IconQrcode,
+  IconTournament,
+  IconTrophy,
+} from "@tabler/icons-react";
 import PillButton from "../ui/pill-button";
 import eventsData from "../../data/events.json";
-import { WHATSAPP_URL } from "../../lib/constants";
+import { INSTAGRAM_URL, WHATSAPP_URL } from "../../lib/constants";
 
 gsap.registerPlugin(useGSAP);
 
@@ -25,8 +33,17 @@ function FeaturedUpcomingEvent({ event }) {
     { scope: cardRef }
   );
 
+  const isOngoing = event.status === "ongoing";
+
   const details = [
-    event.deadline && { icon: IconCalendarEvent, label: "Registrations", value: `Live till ${event.deadline}` },
+    event.schedule && { icon: IconCalendarEvent, label: "Dates", value: event.schedule },
+    event.platform && { icon: IconCode, label: "Platform", value: event.platform },
+    event.deadline && {
+      icon: IconCalendarEvent,
+      label: "Registrations",
+      value: isOngoing ? `Closed on ${event.deadline}` : `Live till ${event.deadline}`,
+    },
+    event.format && { icon: IconTournament, label: "Format", value: event.format },
     event.prizePool && { icon: IconTrophy, label: "Prize pool", value: event.prizePool },
     event.perks && { icon: IconGift, label: "Perks", value: event.perks },
   ].filter(Boolean);
@@ -125,23 +142,42 @@ function FeaturedUpcomingEvent({ event }) {
           )}
 
           <div className="mt-[2.2vw] flex flex-wrap items-center gap-[1.8vw] max-[1025px]:mt-[5vw] max-[1025px]:gap-[4vw]">
-            <PillButton href={event.link || WHATSAPP_URL}>
-              {event.link ? "Register now" : "Join for updates"}
-            </PillButton>
-            {event.resultsPath && (
-              <Link
-                to={event.resultsPath}
-                className="link-underline inline-flex items-center gap-1.5 text-[1.05vw] font-medium text-white max-[1025px]:text-[2.4vw] max-md:text-[3.8vw]"
-              >
-                Round 2 results
-                <IconArrowRight aria-hidden="true" size={16} stroke={1.8} />
-              </Link>
-            )}
-            {event.registrationNote && (
-              <p className="inline-flex items-center gap-[0.6vw] font-mono text-[0.9vw] text-white/65 max-[1025px]:gap-2 max-[1025px]:text-[2.2vw] max-md:text-[3.4vw]">
-                <IconQrcode aria-hidden="true" className="size-[1.3em] shrink-0 text-[#3b82f6]" stroke={1.6} />
-                <span>{event.registrationNote}</span>
-              </p>
+            {isOngoing && event.resultsPath ? (
+              <>
+                <PillButton to={event.resultsPath}>Round 2 results</PillButton>
+                {event.link && (
+                  <a
+                    href={event.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="link-underline inline-flex items-center gap-1.5 text-[1.05vw] font-medium text-white max-[1025px]:text-[2.4vw] max-md:text-[3.8vw]"
+                  >
+                    View on Unstop
+                    <IconArrowUpRight aria-hidden="true" size={16} stroke={1.8} />
+                  </a>
+                )}
+              </>
+            ) : (
+              <>
+                <PillButton href={event.link || INSTAGRAM_URL}>
+                  {event.link ? "Register now" : "Follow for updates"}
+                </PillButton>
+                {event.resultsPath && (
+                  <Link
+                    to={event.resultsPath}
+                    className="link-underline inline-flex items-center gap-1.5 text-[1.05vw] font-medium text-white max-[1025px]:text-[2.4vw] max-md:text-[3.8vw]"
+                  >
+                    Round 2 results
+                    <IconArrowRight aria-hidden="true" size={16} stroke={1.8} />
+                  </Link>
+                )}
+                {event.registrationNote && (
+                  <p className="inline-flex items-center gap-[0.6vw] font-mono text-[0.9vw] text-white/65 max-[1025px]:gap-2 max-[1025px]:text-[2.2vw] max-md:text-[3.4vw]">
+                    <IconQrcode aria-hidden="true" className="size-[1.3em] shrink-0 text-[#3b82f6]" stroke={1.6} />
+                    <span>{event.registrationNote}</span>
+                  </p>
+                )}
+              </>
             )}
           </div>
         </div>
@@ -154,7 +190,15 @@ function UpcomingEvents() {
   const events = eventsData.upcoming;
 
   if (events.length === 1) return <FeaturedUpcomingEvent event={events[0]} />;
-  if (events.length > 1) return <EventGrid events={events} />;
+  if (events.length > 1) {
+    return (
+      <div className="flex flex-col gap-[3vw] max-[1025px]:gap-[6vw]">
+        {events.map((event) => (
+          <FeaturedUpcomingEvent key={event.title} event={event} />
+        ))}
+      </div>
+    );
+  }
 
   return (
     <div className="flex flex-col items-center gap-[1.5vw] surface-card rounded-2xl border border-white/10 px-[4vw] py-[6vw] text-center max-[1025px]:gap-[4vw] max-[1025px]:py-[12vw]">

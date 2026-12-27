@@ -219,7 +219,7 @@ export default function CodeSolsticeResults() {
       {/* Grand Closing Card */}
       <section
         aria-labelledby="codesolstice-next-steps-heading"
-        className="relative z-20 px-[4vw] pb-[8vw] max-[1025px]:px-[5vw] max-[1025px]:pb-[16vw]"
+        className="relative z-20 px-[4vw] pb-4 max-[1025px]:px-[5vw] max-[1025px]:pb-4"
       >
         <div className="surface-blue-card relative overflow-hidden rounded-[1.75rem] border border-[#93c5fd]/25 p-8 sm:p-10 md:p-14">
           <div
@@ -250,7 +250,7 @@ export default function CodeSolsticeResults() {
                   href={resultsData.unstopUrl}
                   bgColor="rgba(255,255,255,0.12)"
                   textColor="#ffffff"
-                  fillColor="#03050c"
+                  fillColor="#3b82f6"
                 >
                   View on Unstop
                 </PillButton>
