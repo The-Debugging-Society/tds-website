@@ -1,4 +1,5 @@
 import { createRoot } from 'react-dom/client';
+import { Analytics } from '@vercel/analytics/react';
 import './index.css';
 import { createBrowserRouter, createRoutesFromElements, Navigate, Route, RouterProvider } from 'react-router-dom';
 import { Home, About, Community, Layout, Alumni, NotFound, Blogs, Eventspage, Resources, CodeSolsticeResults } from './pages/index.js';
@@ -37,5 +38,8 @@ const router = createBrowserRouter(
 );
 
 createRoot(document.getElementById('root')).render(
-    <RouterProvider router={router} />
+    <>
+        <RouterProvider router={router} />
+        <Analytics />
+    </>
 );
