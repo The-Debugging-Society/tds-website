@@ -133,7 +133,7 @@ export default function DsaBattlegroundsBracket() {
     ? "Congratulations to our Champion."
     : completedMatches > 0
       ? "The knockout rounds are underway."
-      : "Match pairings will be revealed soon.";
+      : "The tournament begins with the Quarterfinals.";
 
   return (
     <main
@@ -165,12 +165,12 @@ export default function DsaBattlegroundsBracket() {
             />
 
             <TextReveal stagger={0.015} animateOnScroll={false}>
-              <h1 className="text-[clamp(2.8rem,6.8vw,6.4rem)] font-semibold leading-[0.94] tracking-[-0.03em] text-white">
+              <h1 className="pb-[0.08em] text-[clamp(2.8rem,6.8vw,6.4rem)] font-semibold leading-[1.16] tracking-[-0.03em] text-white">
                 {bracketData.eventTitle}
               </h1>
             </TextReveal>
 
-            <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
               <p className="text-[clamp(1.35rem,2.5vw,2.2rem)] font-medium leading-[1.1] tracking-tight text-white/75">
                 Tournament Bracket
               </p>
@@ -214,7 +214,9 @@ export default function DsaBattlegroundsBracket() {
               <p className="mt-3 max-w-[30ch] text-sm leading-relaxed text-white/60">
                 {completedMatches > 0
                   ? `${completedMatches} of ${totalMatches} knockout matches completed`
-                  : `All ${finalistsCount} finalists selected · Match pairings to be decided`}
+                  : bracketData.pairingsAnnounced
+                    ? "All quarterfinal matchups announced · Matches pending"
+                    : `All ${finalistsCount} finalists selected · Match pairings to be decided`}
               </p>
             </div>
           </div>

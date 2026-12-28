@@ -1,12 +1,12 @@
 {
   "_updateGuide": {
-    "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket. Update this file only — the UI updates automatically.",
-    "replaceDummyParticipants": "Edit names (and optional handles) in selectedParticipants (p-1 through p-8), then set isDummyData to false.",
-    "assignQuarterfinalPairings": "In rounds[0].matches (qf-1 through qf-4), set each slot's participantId to a selectedParticipants id (e.g. 'p-1') OR set name directly. Then set pairingsAnnounced to true.",
-    "recordMatchResult": "Set a match's status to 'completed' (or 'live' while underway), optionally fill each participant's score (number or string), and set winnerId to the winning slot's id (e.g. 'qf-1-a'), participantId (e.g. 'p-1'), or exact participant name.",
-    "automaticProgression": "Winners of qf-1..qf-4 automatically populate sf-1 and sf-2 via sourceMatchId; winners of sf-1 and sf-2 automatically populate final-1; the winner of final-1 automatically becomes the champion.",
-    "manualOverrides": "You can override any semifinal or final slot by filling its name or participantId directly. Leave champion as null unless overriding final-1.",
-    "roundDates": "Optional. Leave date as '' until confirmed, then set e.g. '29 Dec 2026'. Leave scheduledAt as '' on individual matches until confirmed."
+    "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket.",
+    "replaceDummyParticipants": "Edit selectedParticipants to update participant details.",
+    "assignQuarterfinalPairings": "Quarterfinal pairings are announced. Record match results by updating match status, scores, and winnerId.",
+    "recordMatchResult": "Set status to completed or live, enter scores, and set winnerId to the winning slot ID.",
+    "automaticProgression": "Winners automatically progress through the semifinals and grand final.",
+    "manualOverrides": "Leave champion null unless manually overriding the final result.",
+    "roundDates": "Dates and scheduledAt are blank until confirmed."
   },
   "eventTitle": "DSA Battlegrounds",
   "subtitle": "Competitive DSA Tournament",
@@ -25,57 +25,57 @@
   "bracketSize": 8,
   "selectedCount": 8,
   "totalMatches": 7,
-  "pairingsAnnounced": false,
-  "isDummyData": true,
+  "pairingsAnnounced": true,
+  "isDummyData": false,
   "champion": null,
-  "nextStep": "All 8 finalists have been selected. Official match pairings and timings will be revealed here once finalized.",
+  "nextStep": "Quarterfinal fixtures have been announced. Match results will be updated here.",
   "selectedParticipants": [
     {
       "id": "p-1",
-      "name": "Aarav Mehta",
-      "handle": "@aarav_m",
+      "name": "Alisha Singh",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-2",
-      "name": "Ananya Sharma",
-      "handle": "@ananya_s",
+      "name": "Vaibhav Hotchandani",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-3",
-      "name": "Rohan Verma",
-      "handle": "@rohan_v",
+      "name": "Harsh",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-4",
-      "name": "Priyanshi Gupta",
-      "handle": "@priyanshi_g",
+      "name": "Divyansh Balooni",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-5",
-      "name": "Kabir Malhotra",
-      "handle": "@kabir_m",
+      "name": "Shaurya Kushwaha",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-6",
-      "name": "Sneha Nair",
-      "handle": "@sneha_n",
+      "name": "Piyush Mahapatra",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-7",
-      "name": "Vikramaditya Rao",
-      "handle": "@vikram_r",
+      "name": "Aryan Kumar",
+      "handle": "",
       "status": "Selected"
     },
     {
       "id": "p-8",
-      "name": "Ishita Joshi",
-      "handle": "@ishita_j",
+      "name": "Anik Kumar",
+      "handle": "",
       "status": "Selected"
     }
   ],
@@ -98,21 +98,21 @@
           "participants": [
             {
               "id": "qf-1-a",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-3",
+              "name": "Harsh",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             },
             {
               "id": "qf-1-b",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-7",
+              "name": "Aryan Kumar",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             }
           ],
           "winnerId": null,
@@ -129,21 +129,21 @@
           "participants": [
             {
               "id": "qf-2-a",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-8",
+              "name": "Anik Kumar",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             },
             {
               "id": "qf-2-b",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-5",
+              "name": "Shaurya Kushwaha",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             }
           ],
           "winnerId": null,
@@ -160,21 +160,21 @@
           "participants": [
             {
               "id": "qf-3-a",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-1",
+              "name": "Alisha Singh",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             },
             {
               "id": "qf-3-b",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-6",
+              "name": "Piyush Mahapatra",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             }
           ],
           "winnerId": null,
@@ -191,21 +191,21 @@
           "participants": [
             {
               "id": "qf-4-a",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-2",
+              "name": "Vaibhav Hotchandani",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             },
             {
               "id": "qf-4-b",
-              "participantId": null,
-              "name": "",
+              "participantId": "p-4",
+              "name": "Divyansh Balooni",
               "handle": "",
               "seed": null,
               "score": null,
-              "placeholder": "To be decided"
+              "placeholder": ""
             }
           ],
           "winnerId": null,
