@@ -1,0 +1,340 @@
+{
+  "_updateGuide": {
+    "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket. Update this file only — the UI updates automatically.",
+    "replaceDummyParticipants": "Edit names (and optional handles) in selectedParticipants (p-1 through p-8), then set isDummyData to false.",
+    "assignQuarterfinalPairings": "In rounds[0].matches (qf-1 through qf-4), set each slot's participantId to a selectedParticipants id (e.g. 'p-1') OR set name directly. Then set pairingsAnnounced to true.",
+    "recordMatchResult": "Set a match's status to 'completed' (or 'live' while underway), optionally fill each participant's score (number or string), and set winnerId to the winning slot's id (e.g. 'qf-1-a'), participantId (e.g. 'p-1'), or exact participant name.",
+    "automaticProgression": "Winners of qf-1..qf-4 automatically populate sf-1 and sf-2 via sourceMatchId; winners of sf-1 and sf-2 automatically populate final-1; the winner of final-1 automatically becomes the champion.",
+    "manualOverrides": "You can override any semifinal or final slot by filling its name or participantId directly. Leave champion as null unless overriding final-1.",
+    "roundDates": "Optional. Leave date as '' until confirmed, then set e.g. '29 Dec 2026'. Leave scheduledAt as '' on individual matches until confirmed."
+  },
+  "eventTitle": "DSA Battlegrounds",
+  "subtitle": "Competitive DSA Tournament",
+  "tagline": "8 Finalists. 7 Matches. One Champion.",
+  "description": "A competitive DSA tournament on HackerRank hosted by The Debugging Society. The Top 8 finalists face off in a single-elimination knockout bracket across Quarterfinals, Semifinals, and the Grand Final.",
+  "schedule": "",
+  "announcementDate": "",
+  "platform": "HackerRank",
+  "platformUrl": "",
+  "format": "Single Elimination (Top 8)",
+  "formatSummary": "Quarterfinals (4) → Semifinals (2) → Grand Final (1)",
+  "prizePool": "Exciting Prizes",
+  "registrationNote": "Scan the QR code on the poster to register",
+  "image": "/events/DSA%20Batterground.jpg",
+  "status": "pairings_pending",
+  "bracketSize": 8,
+  "selectedCount": 8,
+  "totalMatches": 7,
+  "pairingsAnnounced": false,
+  "isDummyData": true,
+  "champion": null,
+  "nextStep": "All 8 finalists have been selected. Official match pairings and timings will be revealed here once finalized.",
+  "selectedParticipants": [
+    {
+      "id": "p-1",
+      "name": "Aarav Mehta",
+      "handle": "@aarav_m",
+      "status": "Selected"
+    },
+    {
+      "id": "p-2",
+      "name": "Ananya Sharma",
+      "handle": "@ananya_s",
+      "status": "Selected"
+    },
+    {
+      "id": "p-3",
+      "name": "Rohan Verma",
+      "handle": "@rohan_v",
+      "status": "Selected"
+    },
+    {
+      "id": "p-4",
+      "name": "Priyanshi Gupta",
+      "handle": "@priyanshi_g",
+      "status": "Selected"
+    },
+    {
+      "id": "p-5",
+      "name": "Kabir Malhotra",
+      "handle": "@kabir_m",
+      "status": "Selected"
+    },
+    {
+      "id": "p-6",
+      "name": "Sneha Nair",
+      "handle": "@sneha_n",
+      "status": "Selected"
+    },
+    {
+      "id": "p-7",
+      "name": "Vikramaditya Rao",
+      "handle": "@vikram_r",
+      "status": "Selected"
+    },
+    {
+      "id": "p-8",
+      "name": "Ishita Joshi",
+      "handle": "@ishita_j",
+      "status": "Selected"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "qf",
+      "name": "Quarterfinals",
+      "shortName": "QF",
+      "stageOrder": 1,
+      "date": "",
+      "participantCount": 8,
+      "matchCount": 4,
+      "matches": [
+        {
+          "id": "qf-1",
+          "label": "QF 1",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-1-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            },
+            {
+              "id": "qf-1-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-1",
+          "nextSlot": 0
+        },
+        {
+          "id": "qf-2",
+          "label": "QF 2",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-2-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            },
+            {
+              "id": "qf-2-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-1",
+          "nextSlot": 1
+        },
+        {
+          "id": "qf-3",
+          "label": "QF 3",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-3-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            },
+            {
+              "id": "qf-3-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-2",
+          "nextSlot": 0
+        },
+        {
+          "id": "qf-4",
+          "label": "QF 4",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-4-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            },
+            {
+              "id": "qf-4-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": "To be decided"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-2",
+          "nextSlot": 1
+        }
+      ]
+    },
+    {
+      "id": "sf",
+      "name": "Semifinals",
+      "shortName": "SF",
+      "stageOrder": 2,
+      "date": "",
+      "participantCount": 4,
+      "matchCount": 2,
+      "matches": [
+        {
+          "id": "sf-1",
+          "label": "SF 1",
+          "roundId": "sf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "sf-1-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-1",
+              "placeholder": "Winner of QF 1"
+            },
+            {
+              "id": "sf-1-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-2",
+              "placeholder": "Winner of QF 2"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "final-1",
+          "nextSlot": 0
+        },
+        {
+          "id": "sf-2",
+          "label": "SF 2",
+          "roundId": "sf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "sf-2-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-3",
+              "placeholder": "Winner of QF 3"
+            },
+            {
+              "id": "sf-2-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-4",
+              "placeholder": "Winner of QF 4"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "final-1",
+          "nextSlot": 1
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "name": "Grand Final",
+      "shortName": "Final",
+      "stageOrder": 3,
+      "date": "",
+      "participantCount": 2,
+      "matchCount": 1,
+      "matches": [
+        {
+          "id": "final-1",
+          "label": "Grand Final",
+          "roundId": "final",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "final-1-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "sf-1",
+              "placeholder": "Winner of SF 1"
+            },
+            {
+              "id": "final-1-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "sf-2",
+              "placeholder": "Winner of SF 2"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": null,
+          "nextSlot": null
+        }
+      ]
+    }
+  ]
+}
