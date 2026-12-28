@@ -8,6 +8,7 @@ import Eventspage from "./Events";
 import Layout from "./Layout";
 import Resources from "./Resources";
 import CodeSolsticeResults from "./CodeSolsticeResults";
+import DsaBattlegroundsBracket from "./DsaBattlegroundsBracket";
 
 export {
   Home,
@@ -20,4 +21,5 @@ export {
   Blogs,
   Resources,
   CodeSolsticeResults,
+  DsaBattlegroundsBracket,
 };

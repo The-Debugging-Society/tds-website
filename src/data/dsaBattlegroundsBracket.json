@@ -1,0 +1,340 @@
+{
+  "_updateGuide": {
+    "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket.",
+    "replaceDummyParticipants": "Edit selectedParticipants to update participant details.",
+    "assignQuarterfinalPairings": "Quarterfinal pairings are announced. Record match results by updating match status, scores, and winnerId.",
+    "recordMatchResult": "Set status to completed or live, enter scores, and set winnerId to the winning slot ID.",
+    "automaticProgression": "Winners automatically progress through the semifinals and grand final.",
+    "manualOverrides": "Leave champion null unless manually overriding the final result.",
+    "roundDates": "Dates and scheduledAt are blank until confirmed."
+  },
+  "eventTitle": "DSA Battlegrounds",
+  "subtitle": "Competitive DSA Tournament",
+  "tagline": "8 Finalists. 7 Matches. One Champion.",
+  "description": "A competitive DSA tournament on HackerRank hosted by The Debugging Society. The Top 8 finalists face off in a single-elimination knockout bracket across Quarterfinals, Semifinals, and the Grand Final.",
+  "schedule": "",
+  "announcementDate": "",
+  "platform": "HackerRank",
+  "platformUrl": "",
+  "format": "Single Elimination (Top 8)",
+  "formatSummary": "Quarterfinals (4) → Semifinals (2) → Grand Final (1)",
+  "prizePool": "Exciting Prizes",
+  "registrationNote": "Scan the QR code on the poster to register",
+  "image": "/events/DSA%20Batterground.jpg",
+  "status": "pairings_pending",
+  "bracketSize": 8,
+  "selectedCount": 8,
+  "totalMatches": 7,
+  "pairingsAnnounced": true,
+  "isDummyData": false,
+  "champion": null,
+  "nextStep": "Quarterfinal fixtures have been announced. Match results will be updated here.",
+  "selectedParticipants": [
+    {
+      "id": "p-1",
+      "name": "Alisha Singh",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-2",
+      "name": "Vaibhav Hotchandani",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-3",
+      "name": "Harsh",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-4",
+      "name": "Divyansh Balooni",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-5",
+      "name": "Shaurya Kushwaha",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-6",
+      "name": "Piyush Mahapatra",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-7",
+      "name": "Aryan Kumar",
+      "handle": "",
+      "status": "Selected"
+    },
+    {
+      "id": "p-8",
+      "name": "Anik Kumar",
+      "handle": "",
+      "status": "Selected"
+    }
+  ],
+  "rounds": [
+    {
+      "id": "qf",
+      "name": "Quarterfinals",
+      "shortName": "QF",
+      "stageOrder": 1,
+      "date": "",
+      "participantCount": 8,
+      "matchCount": 4,
+      "matches": [
+        {
+          "id": "qf-1",
+          "label": "QF 1",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-1-a",
+              "participantId": "p-3",
+              "name": "Harsh",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            },
+            {
+              "id": "qf-1-b",
+              "participantId": "p-7",
+              "name": "Aryan Kumar",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-1",
+          "nextSlot": 0
+        },
+        {
+          "id": "qf-2",
+          "label": "QF 2",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-2-a",
+              "participantId": "p-8",
+              "name": "Anik Kumar",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            },
+            {
+              "id": "qf-2-b",
+              "participantId": "p-5",
+              "name": "Shaurya Kushwaha",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-1",
+          "nextSlot": 1
+        },
+        {
+          "id": "qf-3",
+          "label": "QF 3",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-3-a",
+              "participantId": "p-1",
+              "name": "Alisha Singh",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            },
+            {
+              "id": "qf-3-b",
+              "participantId": "p-6",
+              "name": "Piyush Mahapatra",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-2",
+          "nextSlot": 0
+        },
+        {
+          "id": "qf-4",
+          "label": "QF 4",
+          "roundId": "qf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "qf-4-a",
+              "participantId": "p-2",
+              "name": "Vaibhav Hotchandani",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            },
+            {
+              "id": "qf-4-b",
+              "participantId": "p-4",
+              "name": "Divyansh Balooni",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "placeholder": ""
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "sf-2",
+          "nextSlot": 1
+        }
+      ]
+    },
+    {
+      "id": "sf",
+      "name": "Semifinals",
+      "shortName": "SF",
+      "stageOrder": 2,
+      "date": "",
+      "participantCount": 4,
+      "matchCount": 2,
+      "matches": [
+        {
+          "id": "sf-1",
+          "label": "SF 1",
+          "roundId": "sf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "sf-1-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-1",
+              "placeholder": "Winner of QF 1"
+            },
+            {
+              "id": "sf-1-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-2",
+              "placeholder": "Winner of QF 2"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "final-1",
+          "nextSlot": 0
+        },
+        {
+          "id": "sf-2",
+          "label": "SF 2",
+          "roundId": "sf",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "sf-2-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-3",
+              "placeholder": "Winner of QF 3"
+            },
+            {
+              "id": "sf-2-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "qf-4",
+              "placeholder": "Winner of QF 4"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": "final-1",
+          "nextSlot": 1
+        }
+      ]
+    },
+    {
+      "id": "final",
+      "name": "Grand Final",
+      "shortName": "Final",
+      "stageOrder": 3,
+      "date": "",
+      "participantCount": 2,
+      "matchCount": 1,
+      "matches": [
+        {
+          "id": "final-1",
+          "label": "Grand Final",
+          "roundId": "final",
+          "status": "pending",
+          "scheduledAt": "",
+          "participants": [
+            {
+              "id": "final-1-a",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "sf-1",
+              "placeholder": "Winner of SF 1"
+            },
+            {
+              "id": "final-1-b",
+              "participantId": null,
+              "name": "",
+              "handle": "",
+              "seed": null,
+              "score": null,
+              "sourceMatchId": "sf-2",
+              "placeholder": "Winner of SF 2"
+            }
+          ],
+          "winnerId": null,
+          "notes": "",
+          "nextMatchId": null,
+          "nextSlot": null
+        }
+      ]
+    }
+  ]
+}

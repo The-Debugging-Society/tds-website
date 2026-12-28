@@ -2,7 +2,7 @@ import { createRoot } from 'react-dom/client';
 import { Analytics } from '@vercel/analytics/react';
 import './index.css';
 import { createBrowserRouter, createRoutesFromElements, Navigate, Route, RouterProvider } from 'react-router-dom';
-import { Home, About, Community, Layout, Alumni, NotFound, Blogs, Eventspage, Resources, CodeSolsticeResults } from './pages/index.js';
+import { Home, About, Community, Layout, Alumni, NotFound, Blogs, Eventspage, Resources, CodeSolsticeResults, DsaBattlegroundsBracket } from './pages/index.js';
 import { UpcomingEvents, PastEvents, PastWorkshops } from './components/Events/index.js';
 
 const router = createBrowserRouter(
@@ -22,6 +22,7 @@ const router = createBrowserRouter(
                     <Route path="past-workshop" element={<PastWorkshops />} />
                 </Route>
                 <Route path="/codesolstice/round-1" element={<CodeSolsticeResults />} />
+                <Route path="/dsa-battlegrounds/bracket" element={<DsaBattlegroundsBracket />} />
                 <Route path="/codesolstice" element={<Navigate to="/codesolstice/round-1" replace />} />
                 <Route path="/codesolstice/results" element={<Navigate to="/codesolstice/round-1" replace />} />
                 <Route path="/codesolstice/round-2" element={<Navigate to="/codesolstice/round-1" replace />} />

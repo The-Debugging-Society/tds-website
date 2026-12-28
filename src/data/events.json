@@ -32,10 +32,10 @@
       "subtitle": "Competitive DSA Tournament",
       "status": "ongoing",
       "tags": ["Ongoing", "HackerRank", "DSA"],
-      "description": "A competitive DSA tournament on HackerRank. Battle through open contests to break into the Top 16 and claim the winner's spot.",
+      "description": "A competitive DSA tournament on HackerRank. Battle through open contests to break into the Top 8 and claim the winner's spot.",
       "schedule": "19th – 31st December, 2026",
       "platform": "HackerRank",
-      "format": "Open Contests → Top 16 → Winner",
+      "format": "Open Contests → Top 8 → Winner",
       "prizePool": "Exciting Prizes",
       "registrationNote": "Scan the QR code on the poster to register",
       "image": "/events/DSA%20Batterground.jpg"

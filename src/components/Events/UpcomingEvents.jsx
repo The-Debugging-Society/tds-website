@@ -142,7 +142,11 @@ function FeaturedUpcomingEvent({ event }) {
           )}
 
           <div className="mt-[2.2vw] flex flex-wrap items-center gap-[1.8vw] max-[1025px]:mt-[5vw] max-[1025px]:gap-[4vw]">
-            {isOngoing && event.resultsPath ? (
+            {event.title === "DSA Battlegrounds" ? (
+              <PillButton to="/dsa-battlegrounds/bracket">
+                View Tournament Bracket
+              </PillButton>
+            ) : isOngoing && event.resultsPath ? (
               <>
                 <PillButton to={event.resultsPath}>Round 1 results</PillButton>
                 {event.link && (
