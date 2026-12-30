@@ -1,3 +1,4 @@
+
 {
   "_updateGuide": {
     "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket.",
@@ -28,7 +29,7 @@
   "pairingsAnnounced": true,
   "isDummyData": false,
   "champion": null,
-  "nextStep": "Quarterfinal fixtures have been announced. Match results will be updated here.",
+  "nextStep": "Quarterfinals completed. Semifinalists have been decided.",
   "selectedParticipants": [
     {
       "id": "p-1",
@@ -93,7 +94,7 @@
           "id": "qf-1",
           "label": "QF 1",
           "roundId": "qf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -115,7 +116,7 @@
               "placeholder": ""
             }
           ],
-          "winnerId": null,
+          "winnerId": "qf-1-b",
           "notes": "",
           "nextMatchId": "sf-1",
           "nextSlot": 0
@@ -124,7 +125,7 @@
           "id": "qf-2",
           "label": "QF 2",
           "roundId": "qf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -146,7 +147,7 @@
               "placeholder": ""
             }
           ],
-          "winnerId": null,
+          "winnerId": "qf-2-a",
           "notes": "",
           "nextMatchId": "sf-1",
           "nextSlot": 1
@@ -155,7 +156,7 @@
           "id": "qf-3",
           "label": "QF 3",
           "roundId": "qf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -177,7 +178,7 @@
               "placeholder": ""
             }
           ],
-          "winnerId": null,
+          "winnerId": "qf-3-b",
           "notes": "",
           "nextMatchId": "sf-2",
           "nextSlot": 0
@@ -186,7 +187,7 @@
           "id": "qf-4",
           "label": "QF 4",
           "roundId": "qf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -208,7 +209,7 @@
               "placeholder": ""
             }
           ],
-          "winnerId": null,
+          "winnerId": "qf-4-b",
           "notes": "",
           "nextMatchId": "sf-2",
           "nextSlot": 1
