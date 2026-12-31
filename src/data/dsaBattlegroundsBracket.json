@@ -28,7 +28,7 @@
   "pairingsAnnounced": true,
   "isDummyData": false,
   "champion": null,
-  "nextStep": "Semifinals completed. Grand Final finalists have been decided.",
+  "nextStep": "Tournament completed. Divyansh Balooni is the champion!",
   "selectedParticipants": [
     {
       "id": "p-1",
@@ -305,7 +305,7 @@
           "id": "final-1",
           "label": "Grand Final",
           "roundId": "final",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -329,7 +329,7 @@
               "placeholder": "Winner of SF 2"
             }
           ],
-          "winnerId": null,
+          "winnerId": "final-1-b",
           "notes": "",
           "nextMatchId": null,
           "nextSlot": null
