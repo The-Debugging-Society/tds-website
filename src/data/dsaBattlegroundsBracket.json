@@ -1,4 +1,3 @@
-
 {
   "_updateGuide": {
     "purpose": "Single source of truth for the DSA Battlegrounds Top 8 single-elimination bracket.",
@@ -29,7 +28,7 @@
   "pairingsAnnounced": true,
   "isDummyData": false,
   "champion": null,
-  "nextStep": "Quarterfinals completed. Semifinalists have been decided.",
+  "nextStep": "Semifinals completed. Grand Final finalists have been decided.",
   "selectedParticipants": [
     {
       "id": "p-1",
@@ -229,7 +228,7 @@
           "id": "sf-1",
           "label": "SF 1",
           "roundId": "sf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -253,7 +252,7 @@
               "placeholder": "Winner of QF 2"
             }
           ],
-          "winnerId": null,
+          "winnerId": "sf-1-a",
           "notes": "",
           "nextMatchId": "final-1",
           "nextSlot": 0
@@ -262,7 +261,7 @@
           "id": "sf-2",
           "label": "SF 2",
           "roundId": "sf",
-          "status": "pending",
+          "status": "completed",
           "scheduledAt": "",
           "participants": [
             {
@@ -286,7 +285,7 @@
               "placeholder": "Winner of QF 4"
             }
           ],
-          "winnerId": null,
+          "winnerId": "sf-2-b",
           "notes": "",
           "nextMatchId": "final-1",
           "nextSlot": 1
